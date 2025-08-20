@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FripWeb</title>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/logo.png" type="image/x-icon">
+  <link rel="stylesheet" href="css/vendre.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+<header>
+  <div class="logo-container">
+    <img src="images/logo.png" alt="Logo FripWeb" class="logo" />
+    <span class="logo-text">FripWeb</span>
+  </div>
+
+  <nav id="main-nav">
+    <a href="index.html" class="active">Accueil</a>
+    <a href="explorer.html">Explorer</a>
+    <a href="vendre.html">Vendre</a>
+    <a href="login.html">Connexion</a>
+  </nav>
+
+  <!-- Actions à droite : coeur (gauche) + hamburger (droite) -->
+  <div class="header-actions">
+    <button class="fav-btn" aria-label="Voir les favoris">
+      <svg class="heart-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"
+        xmlns="http://www.w3.org/2000/svg">
+        <path d="M20.84 4.61a5.5 5.5 0 0 1 0 7.78L12 21 3.16 12.39a5.5 5.5 0 0 1 7.78-7.78L12 5.35l1.06-1.06a5.5 5.5 0 0 1 7.78 0z"
+          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="fav-count">0</span>
+    </button>
+
+    <button class="hamburger" aria-label="Ouvrir le menu" aria-controls="main-nav" aria-expanded="false">
+      <span class="hamburger-box">
+        <span class="hamburger-inner"></span>
+      </span>
+    </button>
+  </div>
+</header>
+<div class="backdrop" data-close-menu></div>
+
+  <main class="sell-page">
+    <h1>Mettre en vente un article</h1>
+    <form class="sell-form">
+      <div class="image-upload">
+        <label for="image">Ajoute une photo</label>
+        <input type="file" id="image" name="image" accept="image/*" required>
+      </div>
+
+      <input type="text" name="title" placeholder="Titre (ex: Veste Zara M)" required>
+      <textarea name="description" rows="4" placeholder="Décris ton article (état, matière, coupe…)" required></textarea>
+
+      <select name="category" required>
+        <option value="">Choisir une catégorie</option>
+        <option value="jeans">Jeans</option>
+        <option value="vestes">Vestes</option>
+        <option value="robes">Robes</option>
+        <option value="chaussures">Chaussures</option>
+        <option value="accessoires">Accessoires</option>
+      </select>
+
+      <input type="number" name="price" placeholder="Prix en CHF" required>
+
+      <label class="delivery-option">
+        <input type="checkbox" name="delivery" />
+        Livraison incluse
+      </label>
+
+      <button type="submit" class="submit-btn">Mettre en vente</button>
+    </form>
+  </main>
+
+  
+  <footer>
+    <div class="footer-links">
+      <a href="#">Conditions générales d’utilisation</a> |
+      <a href="#">Politique de confidentialité</a> |
+      <a href="#">Mentions légales</a> |
+      <a href="#">Contact</a>
+    </div>
+    <p>&copy; 2025 FripWeb - Fait avec passion en Suisse</p>
+  </footer>
+  <script src="js/vendre.js"></script>
+</body>
+</html>

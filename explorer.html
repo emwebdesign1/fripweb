@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Explorer - FripWeb</title>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/explorer.css" />
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="icon" href="images/logo.png" type="image/x-icon">
+</head>
+
+<body>
+<header>
+  <div class="logo-container">
+    <img src="images/logo.png" alt="Logo FripWeb" class="logo" />
+    <span class="logo-text">FripWeb</span>
+  </div>
+
+  <nav id="main-nav">
+    <a href="index.html">Accueil</a>
+    <a href="explorer.html" class="active">Explorer</a>
+    <a href="vendre.html">Vendre</a>
+    <a href="login.html">Connexion</a>
+  </nav>
+
+  <!-- Actions à droite : cœur (gauche) + hamburger (droite) -->
+  <div class="header-actions">
+    <button class="fav-btn" aria-label="Voir les favoris">
+      <svg class="heart-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"
+        xmlns="http://www.w3.org/2000/svg">
+        <path d="M20.84 4.61a5.5 5.5 0 0 1 0 7.78L12 21 3.16 12.39a5.5 5.5 0 0 1 7.78-7.78L12 5.35l1.06-1.06a5.5 5.5 0 0 1 7.78 0z"
+          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="fav-count">0</span>
+    </button>
+
+    <button class="hamburger" aria-label="Ouvrir le menu" aria-controls="main-nav" aria-expanded="false">
+      <span class="hamburger-box">
+        <span class="hamburger-inner"></span>
+      </span>
+    </button>
+  </div>
+</header>
+
+<!-- à placer juste après le header -->
+<div class="backdrop" data-close-menu></div>
+
+
+  <main>
+    <div class="search-filter">
+      <input type="search" id="search-input" placeholder="Rechercher un article..." autocomplete="off" />
+      <select id="price-sort">
+        <option value="default">Trier par</option>
+        <option value="asc">Prix croissant</option>
+        <option value="desc">Prix décroissant</option>
+      </select>
+
+      <div class="categories" id="category-filters">
+        <button data-category="all" class="active">Tous</button>
+        <button data-category="jeans">Jeans</button>
+        <button data-category="vestes">Vestes</button>
+        <button data-category="robes">Robes</button>
+        <button data-category="accessoires">Accessoires</button>
+      </div>
+    </div>
+
+    <div class="product-grid" id="product-grid">
+      <!-- Produits injectés ici -->
+    </div>
+
+    <div class="load-more-container">
+      <button id="load-more-btn" class="btn">Charger plus</button>
+    </div>
+  </main>
+  
+  <footer>
+    <div class="footer-links">
+      <a href="#">Conditions générales d’utilisation</a> |
+      <a href="#">Politique de confidentialité</a> |
+      <a href="#">Mentions légales</a> |
+      <a href="#">Contact</a>
+    </div>
+    <p>&copy; 2025 FripWeb - Fait avec passion en Suisse</p>
+  </footer>
+
+  <script src="js/explorer.js"></script>
+</body>
+
+</html>
